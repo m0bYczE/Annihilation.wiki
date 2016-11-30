@@ -1,6 +1,6 @@
 ### **Commands**
 
-**/anni** - Plugin info`br`
+**/anni** - Plugin info<br>
 **/anni start** - Start the game
 **/class** - Opens a class change GUI
 **/team** - View teams
